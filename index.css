@@ -63,7 +63,7 @@ body {
 .btn {
   height: 70px;
   border: none;
-  border-radius: 15px;
+  border-radius: 90px;
   font-size: 1.3rem;
   font-weight: 600;
   cursor: pointer;
@@ -73,8 +73,22 @@ body {
   user-select: none;
 }
 
+.span-two {
+  grid-column: span 2;
+}
+
 
 /* Operrands */
-.btn operator-btn {
-    background: orange;
+.operator-btn {
+  background-color: #ff9f0a;
+}
+
+.btn:hover {
+  background: rgba(71, 85, 105, 0.85);
+  transform: translateY(-2px);
+  background: rgb(192, 188, 188);
+}
+
+.btn:active {
+  transform: scale(0.94);
 }
