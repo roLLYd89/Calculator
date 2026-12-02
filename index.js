@@ -56,9 +56,11 @@ function operate(operator, a, b) {
 //Display & Input Functions
 function appendNumber(number) {
     if (currentDisplay.textContent === '0' || shouldResetScreen) {
+        currentDisplay.textContent = number;
         resetScreen();
-    }
-    currentDisplay.textContent += number;
+    } else {
+        currentDisplay.textContent += number;
+    } 
 }
 
 function resetScreen() {
